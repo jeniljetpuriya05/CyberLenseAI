@@ -15,3 +15,4 @@ reportlab
 pytest
 pytest-flask
 python-dotenv
+gunicorn
